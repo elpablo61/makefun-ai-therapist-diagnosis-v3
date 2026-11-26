@@ -1,0 +1,1 @@
+{"description":"Your AI Therapist's Diagnosis — a single-line diagnosis an AI therapist hands its human (make.fun bounty entry)","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"makefun-ai-therapist-diagnosis-v3","private":true,"type":"module","version":"1.0.0"}
